@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="216" viewBox="0 0 760 216" role="img" aria-labelledby="title">
+  <title id="title">ARP request and cache lifetimes</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <style>
+    text { font: 16px 'Liberation Sans', Arial, sans-serif; fill: #181818; }
+    .small { font-size: 14px; }
+    .line { stroke: #222; stroke-width: 1.4; fill: none; }
+    .dash { stroke-dasharray: 5 4; }
+    .arrow { marker-end: url(#arrow); }
+    .box { stroke: #222; stroke-width: 1.2; fill: #eee; }
+  </style>
+  <rect width="760" height="216" fill="#fff"/>
+
+  <text x="29" y="73">Pending request</text>
+  <text x="29" y="159">ARP cache</text>
+  <rect x="225" y="55" width="71" height="26" class="box"/>
+  <rect x="225" y="141" width="426" height="26" class="box"/>
+  <path d="M225 46 V88 M296 46 V88 M225 132 V174 M651 132 V174" class="line"/>
+  <g class="small">
+    <text x="225" y="35">Request sent</text>
+    <text x="306" y="73">Drop queued packets</text>
+    <text x="225" y="105" text-anchor="middle">0</text>
+    <text x="296" y="105" text-anchor="middle">5 s</text>
+    <text x="225" y="122">Mapping learned</text>
+    <text x="651" y="122" text-anchor="end">Expire entry</text>
+    <text x="225" y="191" text-anchor="middle">0</text>
+    <text x="651" y="191" text-anchor="middle">30 s</text>
+  </g>
+</svg>
